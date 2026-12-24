@@ -1,4 +1,4 @@
-### Alfi
+### Hello! My name is alfiDzn (alfi)
 
 Indonesian LLM Developer. I build language models from scratch: tokenizer, pretraining, fine-tuning.
 
