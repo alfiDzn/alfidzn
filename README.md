@@ -6,6 +6,7 @@ Indonesian LLM Developer. I build language models from scratch: tokenizer, pretr
 - Interested in efficient training and small-model reasoning
 
 **ML:** Python · PyTorch · CUDA
+
 **Web:** TypeScript · Next.js · Tailwind CSS
 
 [Kaggle](https://www.kaggle.com/alfidzn) · [Instagram](https://instagram.com/alfidzn._)
